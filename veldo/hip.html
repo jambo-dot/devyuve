@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="eng"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><link href="hip_files/index.css" rel="stylesheet">
+    </head><body><svg widtht="100" height="100">
+        <rect width="100px" height="100px" fill="green"></rect>
+        <circle cx="50px" cy="50px" r="35" stroke="blue" stroke-width="4" fill="yellow"></circle>
+        <text font-size="30" anchor="middle" font-family="Verdana" x="20" y="60">YBS</text>
+    <!-- Code injected by live-server -->
+<script>
+	//   &lt;-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i &lt; sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href &amp;&amp; typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&amp;|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') &gt;= 0 ? '&amp;' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage &amp;&amp; !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// 
+</script>
+</svg>
+    <p>
+    </p><form action="https://www.bbc.com/swahili/topics/ckdxndddjkxt">
+    <label for="fname">First Name</label>
+    <input type="text" name="fname" id="fname" minlength="3" required=""><br>
+    <label for="jname">Second Name</label>
+    <input type="text" name="jname" id="jname" minlength="3" required=""><br>
+    <label for="gname">Last Name</label>
+    <input type="text" name="gname" id="gname" minlength="3"><br>
+    <label for="Number">Enter Phone Number</label>
+    <input type="tel" name="Number" id="Number" minlength="10" required=""><br>
+    <label for="paswed">Enter Your Password</label>
+    <input type="password" name="paswed" id="paswed" minlength="9">
+    <p font-size="30px">Choose Your Gender</p>
+    <input type="radio" name="gender" id="put" required="">
+    <label for="put">Male</label>
+    <input type="radio" name="gender" id="put" required="">
+    <label for="jin">Female</label>
+    <input text-align="center" width="70px" height="20px" type="submit" value="LOG IN">
+</form>
+
+ 
+
+</body></html>
